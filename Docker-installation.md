@@ -9,7 +9,8 @@ sed -i 's,/usr/cbs/bio/src/signalp-4.1,/home/linuxbrew/data/signalp-4.1,g' signa
 ##### 4) Download the RepBase RepeatMasker Library (academic license only). This step is optional but highly recommended.  You will first need to register with GIRI and then can download from command line like this:
 ```
 #download RepeatMasker libraries and install
-wget --user name --password pass http://www.girinst.org/server/RepBase/protected/repeatmaskerlibraries/RepBaseRepeatMaskerEdition-20170127.tar.gz
+wget --user name --password pass \
+http://www.girinst.org/server/RepBase/protected/repeatmaskerlibraries/RepBaseRepeatMaskerEdition-20170127.tar.gz
 tar zxvf RepBaseRepeatMaskerEdition-20170127.tar.gz -C $HOME/.linuxbrew/opt/repeatmasker/libexec
 
 #now re-setup RepeatMasker to build DB
