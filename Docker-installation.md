@@ -1,4 +1,4 @@
-Because several software packages that funannotate uses have licenses that restrict distribution, there is not an all-inclusive docker container.  To workaround this, I've created a docker image that contains nearly all of funannotate and a fairly straight forward way to get started which I'll highlight below:
+I've made this docker image as many people have had problems with dependencies.  This does work, although I find running funannotate through docker to be slower than a native install.  Also, because several software packages that funannotate uses have licenses that restrict distribution, there is not an all-inclusive docker container.  To workaround this, I've created a docker image that contains nearly all of funannotate and a fairly straight forward way to get started which I'll highlight below:
 
 ##### 1) Download GeneMark-ES linux 64 bit version and 64 bit key [here](http://exon.gatech.edu/Genemark/license_download.cgi).
 ##### 2) Get SignalP4.1 for linux 64 from CBS [here](). This is optional but recommended. 
