@@ -6,6 +6,16 @@ Because several software packages that funannotate uses have licenses that restr
 ```
 sed -i 's,/usr/cbs/bio/src/signalp-4.1,/home/linuxbrew/data/signalp-4.1,g' signalp-4.1/signalp
 ```
+##### 4) Download the RepBase RepeatMasker Library (academic license only). Step is optional, need to register with GIRI and then can download from command line like this:
+```
+#download RepeatMasker libraries and install
+wget --user name --password pass http://www.girinst.org/server/RepBase/protected/repeatmaskerlibraries/RepBaseRepeatMaskerEdition-20170127.tar.gz
+tar zxvf RepBaseRepeatMaskerEdition-20170127.tar.gz -C $HOME/.linuxbrew/opt/repeatmasker/libexec
+
+#now re-setup RepeatMasker to build DB
+brew postinstall repeatmasker
+```
+
 ##### 4) Move all of your input files for funannotate into this same directory, i.e. genome.fasta, any transcript/protein evidence, PASA/transdecoder models, etc.  Then download/launch the funannotate docker image:
 ```
 docker run -it --rm -v $PWD:/home/linuxbrew/data nextgenusfs/funannotate bash
