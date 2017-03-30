@@ -31,4 +31,4 @@ Note you must run this command every time you startup the funannotate docker ima
 ```
 funannotate setup -m dep
 ```
-##### 7) You should now be ready to run funannotate
+##### 7) You should now be ready to run funannotate.
