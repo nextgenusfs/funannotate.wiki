@@ -6,7 +6,7 @@ Because several software packages that funannotate uses have licenses that restr
 ```
 sed -i 's,/usr/cbs/bio/src/signalp-4.1,/home/linuxbrew/data/signalp-4.1,g' signalp-4.1/signalp
 ```
-##### 4) Download the RepBase RepeatMasker Library (academic license only). Step is optional, need to register with GIRI and then can download from command line like this:
+##### 4) Download the RepBase RepeatMasker Library (academic license only). This step is optional but highly recommended.  You will first need to register with GIRI and then can download from command line like this:
 ```
 #download RepeatMasker libraries and install
 wget --user name --password pass http://www.girinst.org/server/RepBase/protected/repeatmaskerlibraries/RepBaseRepeatMaskerEdition-20170127.tar.gz
@@ -16,18 +16,18 @@ tar zxvf RepBaseRepeatMaskerEdition-20170127.tar.gz -C $HOME/.linuxbrew/opt/repe
 brew postinstall repeatmasker
 ```
 
-##### 4) Move all of your input files for funannotate into this same directory, i.e. genome.fasta, any transcript/protein evidence, PASA/transdecoder models, etc.  Then download/launch the funannotate docker image:
+##### 5) Move all of your input files for funannotate into this same directory, i.e. genome.fasta, any transcript/protein evidence, PASA/transdecoder models, etc.  Then download/launch the funannotate docker image:
 ```
 docker run -it --rm -v $PWD:/home/linuxbrew/data nextgenusfs/funannotate bash
 ```
-##### 5) You should now be in the Docker container, you just need to activate GeneMark by running:
+##### 6) You should now be in the Docker container, you just need to activate GeneMark by running:
 ```
 cp gm_key_64 ~/.gm_key
 ```
 Note you must run this command every time you startup the funannotate docker image or GeneMark will not be activated.
 
-##### 6) You can validate the setup is working by running the following funannotate command and answer `y` to DB location question:
+##### 7) You can validate the setup is working by running the following funannotate command and answer `y` to DB location question:
 ```
 funannotate setup -m dep
 ```
-##### 7) You can now run funannotate from the shared docker container and OS folder you are in.
+##### 7) You should now be ready to run funannotate
