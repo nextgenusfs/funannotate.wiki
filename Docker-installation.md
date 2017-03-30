@@ -18,6 +18,6 @@ Note you must run this command every time you startup the funannotate docker ima
 
 ##### 6) You can validate the setup is working by running the following funannotate command and answer `y` to DB location question:
 ```
-funannotate setup -m db
+funannotate setup -m dep
 ```
 ##### 7) You can now run funannotate from the shared docker container and OS folder you are in.
