@@ -1,8 +1,8 @@
-###Installation on Mac OSX
+### Installation on Mac OSX
 
 You will need working knowledge of terminal and command line utilities in order to install/run funannotate.  By far the most challenging aspect is installing all of the dependencies correctly.  On Mac OSX, to install these tools we will rely extensively on HomeBrew.  Note HomeBrew is not actually a dependency of funannotate, but for this installation guide it is required.  You will also need to have `sudo` privileges to get all of these tools installed.
 
-####Step-by-step instructions:
+#### Step-by-step instructions:
 
 1) Install HomeBrew
 ```
