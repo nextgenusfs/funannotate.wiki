@@ -1,7 +1,7 @@
 ## Frequently Asked Questions
 
 ### 1) Homebrew/LinuxBrew installation failed?
-Due to the large numer of dependencies that funannotate uses, I've tried to use Homebrew/Linuxbrew to make this easier to install.  On most systems, this works well.  On other systems, this does not work very well (notably large compute clusters, shared servers, etc).  Funannotate was built with a single user in mind, i.e. processes are spawned over several CPUs, but not across several nodes.  At any rate, you don't have to use Homebrew/Linuxbrew to install funannotate, you can do it manually and `git clone` the repository and then setup the external tools manually as well.  There are several scripts that can help you, notably the `funannotate check` will get you version of several python modules are installed.  Additionally `funannotate setup` will aid you in downloaded databases and checking external dependencies.
+Due to the large numer of dependencies that funannotate uses, I've tried to use Homebrew/Linuxbrew to make this easier to install.  On most systems, this works well.  On other systems, this does not work very well (notably large compute clusters, shared servers, etc).  Funannotate was built with a single user in mind, i.e. processes are spawned over several CPUs, but not across several nodes.  At any rate, you don't have to use Homebrew/Linuxbrew to install funannotate, you can do it manually and `git clone` the repository and then setup the external tools manually as well.  There are several scripts that can help you, notably the `funannotate check` will get you version of several python modules are installed.  Additionally `funannotate setup` will aid you in downloaded databases and checking external dependencies.  There is also a docker container that you can try.
 
 ### 2) I got an error, what should I do?
 You can file an issue on GitHub.  Be sure to include the command you issued and the traceback error that you got in the script.  Attaching logfiles is also helpful to diagnose the problem.  Most of the time, problems arise because a particular external tool was not installed correctly.  There are of course bugs in the scripts, when/if you find them, please report them so I can get them fixed.
@@ -42,4 +42,3 @@ cp gag/genome.gbf $genome.gbk
 cp gag/genome.gff $genome.gff3
 cp gag/genome.fsa $genome.scaffolds.fa
 ```
-
