@@ -6,7 +6,7 @@ funannotate is a pipeline for genome annotation (built specifically for fungi, b
 
 funannotate will likely run on any POSIX system, although it has only been tested on Mac OSX and Ubuntu.
 
-* [Mac OSX install instructions](docs/mac_install.md)
+* [Mac OSX install instructions](wiki/Mac-OS-Installation)
 * [Ubuntu install instructions](docs/ubuntu_install.md)
 * [Docker container instructions](wiki/funannotate-on-Docker)
 * [FAQS](docs/faqs.md)
