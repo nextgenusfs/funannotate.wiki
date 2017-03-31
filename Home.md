@@ -29,7 +29,7 @@ To see the help menu, simply type `funannotate` in the terminal window.  Similar
 $  funannotate
 
 Usage:       funannotate <command> <arguments>
-version:     0.3.7
+version:     0.6.0
 
 Description: Funannotate is a genome prediction, annotation, and comparison pipeline.
     
@@ -44,7 +44,9 @@ Command:     clean          Find/remove small repetitive contigs
              fix            Remove adapter/primer contamination from NCBI error report
              check          Check Python module versions installed
              
-             setup          Setup/Install databases and check dependencies    
+             setup          Setup/Install databases and check dependencies
+             outgroups      Manage outgroups for funannotate compare
+             eggnog         Manage EggNog Databases
 ```
 
 ### Using funannotate: a simple walkthrough
