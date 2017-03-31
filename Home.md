@@ -20,7 +20,7 @@ To run the setup script, type:
 funannotate setup -m all
 ```
 
-Most problems that people have are with dependencies and installation of funannotate.  Here are some Frequently Asked Questions: [FAQ](docs/faqs.md)
+Most problems that people have are with dependencies and installation of funannotate.  Here are some Frequently Asked Questions: [FAQ](wiki/Frequently-asked-Questions)
 
 ### Funannotate help menu
 
