@@ -117,7 +117,7 @@ find . -name "*.pl" | xargs gsed -i 's,#!/usr/bin/perl,#!/usr/bin/env perl,g'
 
 The script will download and format necessary databases and then check all of the dependencies of funannotate - any tool not properly installed will be flagged by the script.
 
-####Python Dependencies:
+#### Python Dependencies:
 * Python 2
 * Biopython
 * psutil
@@ -129,7 +129,7 @@ The script will download and format necessary databases and then check all of th
 * seaborn
 * sklearn library
 
-####Software Dependencies:
+#### Software Dependencies:
 * HomeBrew
 * Perl
 * BioPerl
@@ -153,5 +153,5 @@ The script will download and format necessary databases and then check all of th
 * mafft
 * trimal
 
-####Environmental variables:
+#### Environmental variables:
 EVM_HOME, GENEMARK_PATH, BAMTOOLS_PATH, AUGUSTUS_CONFIG_PATH
