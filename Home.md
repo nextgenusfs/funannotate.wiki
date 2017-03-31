@@ -9,7 +9,7 @@ funannotate will likely run on any POSIX system, although it has only been teste
 * [Mac OSX install instructions](wiki/Mac-OS-Installation)
 * [Ubuntu install instructions](wiki/Ubuntu-Installation)
 * [Docker container instructions](wiki/funannotate-on-Docker)
-* [FAQS](docs/faqs.md)
+* [FAQS](wiki/Frequently-asked-Questions)
 
 ### Setup
 
