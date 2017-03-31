@@ -17,7 +17,7 @@ See installation instructions, but funannotate will also download and format the
 
 To run the setup script, type:
 ```
-funannotate setup --all
+funannotate setup -m all
 ```
 
 Most problems that people have are with dependencies and installation of funannotate.  Here are some Frequently Asked Questions: [FAQ](docs/faqs.md)
