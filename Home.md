@@ -17,7 +17,7 @@ See installation instructions, but funannotate will also download and format the
 
 To run the setup script, type:
 ```
-funannotate setup -m all
+funannotate setup -m all -d /path/to/database
 ```
 
 Most problems that people have are with dependencies and installation of funannotate.  Here are some Frequently Asked Questions: [FAQ](wiki/Frequently-asked-Questions)
