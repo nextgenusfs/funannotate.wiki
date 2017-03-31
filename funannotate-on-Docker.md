@@ -8,13 +8,8 @@ sed -i 's,/usr/cbs/bio/src/signalp-4.1,/home/linuxbrew/data/signalp-4.1,g' signa
 ```
 ##### 4) Download the RepBase RepeatMasker Library (academic license only). This step is optional but highly recommended.  You will first need to register with GIRI and then can download from command line like this:
 ```
-#download RepeatMasker libraries and install
 wget --user name --password pass \
 http://www.girinst.org/server/RepBase/protected/repeatmaskerlibraries/RepBaseRepeatMaskerEdition-20170127.tar.gz
-tar zxvf RepBaseRepeatMaskerEdition-20170127.tar.gz -C $HOME/.linuxbrew/opt/repeatmasker/libexec
-
-#now re-setup RepeatMasker to build DB
-brew postinstall repeatmasker
 ```
 
 ##### 5) Move all of your input files for funannotate into this same directory, i.e. genome.fasta, any transcript/protein evidence, PASA/transdecoder models, etc.  Then download/launch the funannotate docker image:
@@ -25,7 +20,14 @@ docker run -it --rm -v $PWD:/home/linuxbrew/data nextgenusfs/funannotate bash
 ```
 cp gm_key_64 ~/.gm_key
 ```
-Note you must run this command every time you startup the funannotate docker image or GeneMark will not be activated.
+If you downloaded the RepeatMasker Libraries, install them like so:
+```
+tar zxvf RepBaseRepeatMaskerEdition-20170127.tar.gz -C $HOME/.linuxbrew/opt/repeatmasker/libexec
+
+#now re-setup RepeatMasker to build DB
+brew postinstall repeatmasker
+```
+Note you must run these command every time you startup the funannotate docker image or GeneMark will not be activated.
 
 ##### 7) You can validate the setup is working by running the following funannotate command and answer `y` to DB location question:
 ```
