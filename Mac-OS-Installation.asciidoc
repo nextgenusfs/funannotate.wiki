@@ -30,9 +30,9 @@ pip install -U biopython natsort psutil goatools fisher numpy pandas matplotlib 
 
 4) Install Perl modules via cpanm (`brew install cpanm`)
 ```
-cpanm Bio::Perl Getopt::Long Pod::Usage File::Basename threads threads::shared \
+cpanm Getopt::Long Pod::Usage File::Basename threads threads::shared \
            Thread::Queue Carp Data::Dumper YAML Hash::Merge Logger::Simple Parallel::ForkManager \
-           DBI Text::Soundex Scalar::Util::Numeric Tie::File POSIX Storable 
+           DBI Text::Soundex Scalar::Util::Numeric Tie::File POSIX Storable Clone Bio::Perl
 ```
 5) Install funannotation via homebrew
 ```
